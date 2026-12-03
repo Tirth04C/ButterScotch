@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butterscotch | Discover What to Watch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="home">
+        <div class="topbar">
+            <a class="logo" href="#home">BUTTER<span>SCOTCH</span></a>
+            <nav class="navigation">
+                <a href="login.html">Login</a>
+                <a href="#home">Home</a>
+                <a href="#trending">Trending</a>
+                <a href="#mylist">My List <span class="nav-count" id="navCount">0</span></a>
+                <a href="#buttermeter">Butter Meter</a>
+                <a href="#collections">Collections</a>
+                <a href="#community">Community</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR NEXT GREAT WATCH STARTS HERE</p>
+                <h1>Good stories.<br><span>Better choices.</span></h1>
+                <p class="hero-text">Discover movies, shows and anime, keep track of what you watch, and find your people.</p>
+                <a class="main-button" href="#trending">Explore what's trending <span>→</span></a>
+            </div>
+            <div class="hero-note">
+                <span class="note-star">✦</span>
+                <p>Not another streaming app.</p>
+                <small>A place to discover, rate and share.</small>
+            </div>
+        </section>
+
+        <section class="section trending-section" id="trending">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE CURRENT FAVOURITES</p>
+                    <h2>Trending right now</h2>
+                    <p class="description">Movies and series worth adding to your watchlist.</p>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="movieSearch" placeholder="Search these titles..." aria-label="Search movie titles">
+                    <button type="button" id="searchButton">Search</button>
+                    <button type="button" class="clear-button" id="clearSearch">Clear</button>
+                </div>
+            </div>
+
+            <p id="searchMessage" class="search-message"></p>
+
+            <div class="movie-list" id="movieList">
+                <article class="movie" data-title="Oppenheimer" data-rating="peak" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Oppenheimer movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2023</p><h3>Oppenheimer</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Dune: Part Two" data-rating="go" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune Part Two movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2024</p><h3>Dune: Part Two</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Interstellar" data-rating="peak" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2014</p><h3>Interstellar</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Across the Spider-Verse" data-rating="go" data-type="animation">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_.jpg" alt="Spider-Man Across the Spider-Verse movie poster">
+                    <div class="movie-info"><p class="category">ANIMATION · 2023</p><h3>Across the Spider-Verse</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+
+                <article class="movie" data-title="Inception" data-rating="peak" data-type="movie">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_FMjpg_UX1000_.jpg" alt="Inception movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2010</p><h3>Inception</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="The Dark Knight" data-rating="peak" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2008</p><h3>The Dark Knight</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="La La Land" data-rating="go" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg" alt="La La Land movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2016</p><h3>La La Land</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Everything Everywhere All at Once" data-rating="go" data-type="movie">
+                    <img src="https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg" alt="Everything Everywhere All at Once movie poster">
+                    <div class="movie-info"><p class="category">MOVIE · 2022</p><h3>Everything Everywhere All at Once</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Stranger Things" data-rating="peak" data-type="series">
+                    <img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Stranger Things series poster">
+                    <div class="movie-info"><p class="category">SERIES · 2016–</p><h3>Stranger Things</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Breaking Bad" data-rating="peak" data-type="series">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8EDw0YQfgDDSe9k2v_vfOaNRO2GsAaOw77OxGFk-GcX7vQyzWVzagwmOC&s=10" alt="Breaking Bad series poster">
+                    <div class="movie-info"><p class="category">SERIES · 2008–2013</p><h3>Breaking Bad</h3><span class="rating peak">✦ PEAK</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="Wednesday" data-rating="go" data-type="series">
+                    <img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Wednesday series poster">
+                    <div class="movie-info"><p class="category">SERIES · 2022–</p><h3>Wednesday</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+                <article class="movie" data-title="The Last of Us" data-rating="go" data-type="series">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg" alt="The Last of Us series poster">
+                    <div class="movie-info"><p class="category">SERIES · 2023–</p><h3>The Last of Us</h3><span class="rating go">✦ GO FOR IT</span><div class="movie-actions"><button class="watchlist-button" type="button">＋ Watchlist</button><button class="watched-button" type="button">Mark watched</button></div></div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="section mylist-section" id="mylist">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL CORNER</p>
+                    <h2>My watchlist</h2>
+                    <p class="description">Keep the titles you want to watch in one place.</p>
+                </div>
+                <div class="list-count"><strong id="watchCount">0</strong><span> titles saved</span></div>
+            </div>
+            <div class="list-tabs">
+                <button type="button" class="list-tab active" data-list="watchlist">Want to watch</button>
+                <button type="button" class="list-tab" data-list="watched">Already watched</button>
+            </div>
+            <div class="saved-list" id="savedList">
+                <p class="empty-message">Your list is empty for now. Add a title from Trending!</p>
+            </div>
+        </section>
+
+        <section class="section meter-section" id="buttermeter">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE BUTTERSCOTCH WAY</p>
+                    <h2>Meet the Butter Meter</h2>
+                    <p class="description">Four simple ratings. No complicated review scores.</p>
+                </div>
+            </div>
+            <div class="meter-list">
+                <button class="meter-card meter-filter" type="button" data-filter="peak"><span class="meter-icon">✦</span><h3 class="peak">PEAK</h3><p>An amazing watch. Highly recommended.</p></button>
+                <button class="meter-card meter-filter" type="button" data-filter="go"><span class="meter-icon">↗</span><h3 class="go">GO FOR IT</h3><p>Definitely worth spending your time on.</p></button>
+                <button class="meter-card meter-filter" type="button" data-filter="timepass"><span class="meter-icon">☕</span><h3 class="timepass">TIMEPASS</h3><p>Good enough for a relaxed, casual watch.</p></button>
+                <button class="meter-card meter-filter" type="button" data-filter="skip"><span class="meter-icon">↘</span><h3 class="skip">SKIP IT</h3><p>Probably not worth your time.</p></button>
+            </div>
+        </section>
+
+        <section class="section" id="collections">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PICK YOUR MOOD</p>
+                    <h2>Collections for every mood</h2>
+                    <p class="description">A little inspiration for your next movie night.</p>
+                </div>
+            </div>
+            <div class="collection-list">
+                <article class="collection comfort"><p>01 / FEEL-GOOD</p><h3>Comfort Movies</h3><span>For days when you just need a smile.</span></article>
+                <article class="collection mind"><p>02 / THINK A LITTLE</p><h3>Mind-Bending Stories</h3><span>For stories that stay in your head.</span></article>
+                <article class="collection anime"><p>03 / ANIME WORLD</p><h3>Anime Favourites</h3><span>For unforgettable animated journeys.</span></article>
+            </div>
+        </section>
+
+        <section class="section community-section" id="community">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">MORE THAN JUST WATCHING</p>
+                    <h2>From the community</h2>
+                    <p class="description">A few thoughts from fellow movie lovers.</p>
+                </div>
+            </div>
+            <div class="review-list">
+                <article class="review"><div class="review-top"><span class="avatar">A</span><div><h3>Alex</h3><p>Reviewing Interstellar</p></div><span class="rating peak">✦ PEAK</span></div><blockquote>“A beautiful movie that stays in your mind long after it ends.”</blockquote></article>
+                <article class="review"><div class="review-top"><span class="avatar pink">S</span><div><h3>Sam</h3><p>Reviewing Your Name</p></div><span class="rating go">✦ GO FOR IT</span></div><blockquote>“A lovely story with amazing animation and music.”</blockquote></article>
+            </div>
+
+            <div class="review-form">
+                <h3>Share your own review</h3>
+                <p class="description">Add a quick review. It will stay saved in this browser.</p>
+                <form id="reviewForm">
+                    <input type="text" id="reviewName" placeholder="Your name" maxlength="24" required>
+                    <input type="text" id="reviewTitle" placeholder="Movie or show title" maxlength="50" required>
+                    <select id="reviewRating" required>
+                        <option value="">Choose a Butter Meter rating</option>
+                        <option value="peak">Peak</option>
+                        <option value="go">Go For It</option>
+                        <option value="timepass">Timepass</option>
+                        <option value="skip">Skip It</option>
+                    </select>
+                    <textarea id="reviewText" placeholder="What did you think about it?" maxlength="240" required></textarea>
+                    <button type="submit" class="main-button">Post review</button>
+                </form>
+                <p id="reviewMessage" class="search-message" aria-live="polite"></p>
+            </div>
+            <div class="review-list" id="userReviews"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo" href="#home">BUTTER<span>SCOTCH</span></a>
+        <p>Less scrolling. Better choices. More shared stories.</p>
+        <a class="back-top" href="#home">Back to top ↑</a>
+        <small>© 2026 Butterscotch · Student Web Development Project</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Butterscotch</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">BUTTER<span>SCOTCH</span></a>
+    <a class="back-link" href="index.html">← Back to website</a>
+  </header>
+
+  <main class="login-page">
+    <section class="welcome-panel">
+      <p class="eyebrow">WELCOME TO YOUR NEXT WATCH</p>
+      <h1>Stories are<br><span>better together.</span></h1>
+      <p class="welcome-text">Sign in to save your favourites, build your watchlist and share your thoughts with the Butterscotch community.</p>
+      <div class="feature-note"><span>✦</span><div><strong>Your watchlist, all in one place</strong><p>Keep track of what you want to watch next.</p></div></div>
+      <div class="feature-note"><span>✦</span><div><strong>Find your kind of stories</strong><p>Discover movies, series and anime with the Butter Meter.</p></div></div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-heading">
+        <p class="eyebrow" id="formEyebrow">GOOD TO SEE YOU AGAIN</p>
+        <h2 id="formTitle">Welcome back!</h2>
+        <p id="formSubtitle">Enter your details to continue.</p>
+      </div>
+
+      <form id="authForm" novalidate>
+        <div class="field" id="nameField" hidden>
+          <label for="fullName">Your name</label>
+          <input type="text" id="fullName" placeholder="Enter your name" autocomplete="name">
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          <small class="error" id="emailError"></small>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+            <button type="button" class="show-password" id="togglePassword">Show</button>
+          </div>
+          <small class="error" id="passwordError"></small>
+        </div>
+        <div class="form-options" id="loginOptions">
+          <label class="remember"><input type="checkbox" id="rememberMe"> Remember me</label>
+          <a href="#" id="forgotPassword">Forgot password?</a>
+        </div>
+        <button class="submit-button" type="submit" id="submitButton">Log in <span>→</span></button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+
+      <p class="switch-text"><span id="switchPrompt">Don't have an account?</span>
+        <button type="button" id="switchMode">Create account</button>
+      </p>
+      <p class="demo-note">Demo interface · No real account or server is connected yet.</p>
+    </section>
+  </main>
+  <footer class="footer">© 2026 Butterscotch · Discover. Rate. Share.</footer>
+  <script src="login.js"></script>
+</body>
+</html>
